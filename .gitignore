@@ -8,4 +8,3 @@ mountsraspi
 .fact_cache
 infra/.fact_cache
 infra/.vault_pass
-infra/hosts.ci
