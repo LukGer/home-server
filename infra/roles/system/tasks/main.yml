@@ -1,4 +1,0 @@
----
-- include_tasks: netplan.yml
-- include_tasks: essential.yml
-- include_tasks: user.yml
