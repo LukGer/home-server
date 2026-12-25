@@ -34,10 +34,6 @@
         tags:
             - docker
 
-      - role: openclaw
-        tags:
-            - openclaw
-
       - name: containers
         tags:
           - containers
